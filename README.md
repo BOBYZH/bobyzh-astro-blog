@@ -1,23 +1,23 @@
-# Astro Starter Kit: Blog
+# Astro 入門套件：部落格
 
 ```sh
 npm create astro@latest -- --template blog
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+> 🧑‍🚀 **已經是資深太空人了嗎？** 刪除這個檔案。玩得開心！
 
-Features:
+功能：
 
-- ✅ Minimal styling (make it your own!)
-- ✅ 100/100 Lighthouse performance
-- ✅ SEO-friendly with canonical URLs and Open Graph data
-- ✅ Sitemap support
-- ✅ RSS Feed support
-- ✅ Markdown & MDX support
+- ✅ 極簡樣式（改成你自己的風格！）
+- ✅ 100/100 Lighthouse 效能
+- ✅ 對 SEO 友善，支援 canonical URL 與 Open Graph 資料
+- ✅ 支援 Sitemap
+- ✅ 支援 RSS Feed
+- ✅ 支援 Markdown 與 MDX
 
-## 🚀 Project Structure
+## 🚀 專案結構
 
-Inside of your Astro project, you'll see the following folders and files:
+在你的 Astro 專案中，你會看到以下資料夾與檔案：
 
 ```text
 ├── public/
@@ -33,31 +33,31 @@ Inside of your Astro project, you'll see the following folders and files:
 └── tsconfig.json
 ```
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
+Astro 會在 `src/pages/` 目錄中尋找 `.astro` 或 `.md` 檔案。每個頁面會依檔名公開為對應的路由。
 
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
+`src/components/` 沒有什麼特別之處，但我們習慣把任何 Astro/React/Vue/Svelte/Preact 元件放在這裡。
 
-The `src/content/` directory contains "collections" of related Markdown and MDX documents. Use `getCollection()` to retrieve posts from `src/content/blog/`, and type-check your frontmatter using an optional schema. See [Astro's Content Collections docs](https://docs.astro.build/en/guides/content-collections/) to learn more.
+`src/content/` 目錄包含相關 Markdown 與 MDX 文件的「集合」（collections）。使用 `getCollection()` 從 `src/content/blog/` 取得文章，並可選擇以 schema 對 frontmatter 進行型別檢查。詳情請參閱 [Astro 的 Content Collections 文件](https://docs.astro.build/en/guides/content-collections/)。
 
-Any static assets, like images, can be placed in the `public/` directory.
+圖片等靜態資源可以放在 `public/` 目錄。
 
-## 🧞 Commands
+## 🧞 指令
 
-All commands are run from the root of the project, from a terminal:
+所有指令都從專案根目錄、在終端機中執行：
 
-| Command                   | Action                                           |
+| 指令                      | 動作                                             |
 | :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
+| `npm install`             | 安裝相依套件                                     |
+| `npm run dev`             | 在 `localhost:4321` 啟動本機開發伺服器           |
+| `npm run build`           | 將正式網站建置到 `./dist/`                       |
+| `npm run preview`         | 部署前在本機預覽建置結果                         |
+| `npm run astro ...`       | 執行 CLI 指令，例如 `astro add`、`astro check`   |
+| `npm run astro -- --help` | 取得 Astro CLI 的使用說明                        |
 
-## 👀 Want to learn more?
+## 👀 想了解更多？
 
-Check out [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+請參閱 [我們的文件](https://docs.astro.build)，或加入我們的 [Discord 伺服器](https://astro.build/chat)。
 
-## Credit
+## 致謝
 
-This theme is based off of the lovely [Bear Blog](https://github.com/HermanMartinus/bearblog/).
+此主題以優秀的 [Bear Blog](https://github.com/HermanMartinus/bearblog/) 為基礎。
