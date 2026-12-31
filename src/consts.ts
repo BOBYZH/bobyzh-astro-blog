@@ -4,6 +4,7 @@
 // Social profile URLs. Override with SOCIAL_HACKMD_URL and SOCIAL_GITHUB_URL.
 // Footer author name. Override with AUTHOR_NAME.
 // Site name. Override with SITE_TITLE.
+// Footer copyright year is computed in SITE_TIME_ZONE.
 
 export const SITE_DESCRIPTION = 'Welcome to my website!';
 
@@ -33,3 +34,12 @@ export const SITE_TITLE = configuredValue(
 	import.meta.env.SITE_TITLE,
 	DEFAULT_SITE_TITLE,
 );
+
+export const SITE_TIME_ZONE = 'Asia/Taipei';
+
+export function getCopyrightYear(date: Date = new Date()): string {
+	return new Intl.DateTimeFormat('en', {
+		year: 'numeric',
+		timeZone: SITE_TIME_ZONE,
+	}).format(date);
+}

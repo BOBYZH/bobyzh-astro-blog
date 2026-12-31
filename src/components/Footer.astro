@@ -1,13 +1,13 @@
 ---
-import { AUTHOR_NAME, SOCIAL_GITHUB_URL, SOCIAL_HACKMD_URL } from '../consts';
+import { AUTHOR_NAME, getCopyrightYear, SOCIAL_GITHUB_URL, SOCIAL_HACKMD_URL } from '../consts';
 
-const today = new Date();
+const copyrightYear = getCopyrightYear();
 ---
 
 <footer>
 	Writing since 2020. Self-hosted since 2026.
 	<br />
-	&copy; {today.getFullYear()} {AUTHOR_NAME}. All rights reserved.
+	&copy; {copyrightYear} {AUTHOR_NAME}. All rights reserved.
 	<div class="social-links">
 		<a href={SOCIAL_HACKMD_URL} target="_blank">
 			<span class="sr-only">HackMD</span>
