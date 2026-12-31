@@ -7,14 +7,23 @@ import FormattedDate from '../components/FormattedDate.astro';
 import Header from '../components/Header.astro';
 import { SITE_TITLE } from '../consts';
 
-type Props = CollectionEntry<'blog'>['data'];
+type Props = CollectionEntry<'blog'>['data'] & {
+	slug?: string;
+	ogType?: 'website' | 'article';
+};
 
-const { title, description, pubDate, updatedDate, heroImage } = Astro.props;
+const { title, description, pubDate, updatedDate, heroImage, slug, ogType = 'article' } = Astro.props;
+const shareImage = heroImage ?? (slug ? `/og/${slug}.png` : undefined);
 ---
 
 <html lang="en">
 	<head>
-		<BaseHead title={`${title} | ${SITE_TITLE}`} description={description} />
+		<BaseHead
+			title={`${title} | ${SITE_TITLE}`}
+			description={description}
+			image={shareImage}
+			type={ogType}
+		/>
 		<style>
 			main {
 				width: calc(100% - 2em);
