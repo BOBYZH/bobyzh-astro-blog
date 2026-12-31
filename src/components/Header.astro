@@ -1,4 +1,5 @@
 ---
+import { BLOG_CATEGORIES } from '../categories';
 import { SITE_TITLE, SOCIAL_GITHUB_URL, SOCIAL_HACKMD_URL } from '../consts';
 import HeaderLink from './HeaderLink.astro';
 ---
@@ -11,6 +12,17 @@ import HeaderLink from './HeaderLink.astro';
 		<div class="internal-links">
 			<HeaderLink href="/">Home</HeaderLink>
 			<HeaderLink href="/blog">Blog</HeaderLink>
+			{
+				BLOG_CATEGORIES.map((category) => (
+					<HeaderLink
+						href={`/${category.slug}`}
+						title={category.labelZh}
+						aria-label={category.labelZh}
+					>
+						{category.labelEn}
+					</HeaderLink>
+				))
+			}
 			<HeaderLink href="/about">About</HeaderLink>
 		</div>
 		<div class="social-links">
@@ -73,6 +85,26 @@ import HeaderLink from './HeaderLink.astro';
 	nav a.active {
 		text-decoration: none;
 		border-bottom-color: var(--accent);
+	}
+	.internal-links a[title] {
+		position: relative;
+	}
+	.internal-links a[title]:hover::after,
+	.internal-links a[title]:focus-visible::after {
+		content: attr(title);
+		position: absolute;
+		left: 50%;
+		top: calc(100% - 0.15em);
+		transform: translateX(-50%);
+		padding: 0.3em 0.55em;
+		border-radius: 4px;
+		background: rgb(var(--gray-dark));
+		color: white;
+		font-size: 0.8rem;
+		line-height: 1.2;
+		white-space: nowrap;
+		z-index: 20;
+		pointer-events: none;
 	}
 	.social-links,
 	.social-links a {
