@@ -1,10 +1,16 @@
-# Astro 入門套件：部落格
+# Bob Yu-Zhen Huang的個人部落格開發計畫
+- URL：[https://bobyzh.pages.dev/blog/](https://bobyzh.pages.dev/blog/)
+
+個人功能修改：
+- (WIP)
+
+---
+
+## 入門套件：Astro 
 
 ```sh
 npm create astro@latest -- --template blog
 ```
-
-> 🧑‍🚀 **已經是資深太空人了嗎？** 刪除這個檔案。玩得開心！
 
 功能：
 
@@ -17,7 +23,7 @@ npm create astro@latest -- --template blog
 
 ## 🚀 專案結構
 
-在你的 Astro 專案中，你會看到以下資料夾與檔案：
+在這個 Astro 專案中，你會看到以下資料夾與檔案：
 
 ```text
 ├── public/
@@ -35,7 +41,7 @@ npm create astro@latest -- --template blog
 
 Astro 會在 `src/pages/` 目錄中尋找 `.astro` 或 `.md` 檔案。每個頁面會依檔名公開為對應的路由。
 
-`src/components/` 沒有什麼特別之處，但我們習慣把任何 Astro/React/Vue/Svelte/Preact 元件放在這裡。
+`src/components/` 沒有什麼特別之處，但習慣把任何 Astro/React/Vue/Svelte/Preact 元件放在這裡。
 
 `src/content/` 目錄包含相關 Markdown 與 MDX 文件的「集合」（collections）。使用 `getCollection()` 從 `src/content/blog/` 取得文章，並可選擇以 schema 對 frontmatter 進行型別檢查。詳情請參閱 [Astro 的 Content Collections 文件](https://docs.astro.build/en/guides/content-collections/)。
 
@@ -56,7 +62,7 @@ Astro 會在 `src/pages/` 目錄中尋找 `.astro` 或 `.md` 檔案。每個頁�
 
 ## 👀 想了解更多？
 
-請參閱 [我們的文件](https://docs.astro.build)，或加入我們的 [Discord 伺服器](https://astro.build/chat)。
+請參閱 [文件](https://docs.astro.build)，或加入 [Discord 伺服器](https://astro.build/chat)。
 
 ## 致謝
 
