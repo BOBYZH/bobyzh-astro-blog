@@ -1,11 +1,10 @@
 ---
-
-## title: '分類說明：娛樂休閒'
+title: '分類說明：娛樂休閒'
 description: '遊戲與模型不改怎麼玩？從模型零件混搭到同人誌的書名雙關，記錄玩到一半忍不住動手、動腦的那些事。'
 pubDate: 'Dec 31 2026'
 category: 'leisure-hobbies'
 heroImage: '../../../assets/blog-placeholder-5.jpg'
-
+---
 *Leisure & Hobbies*
 
 有次看完[《機動戰士鋼彈 水星的魔女》的百合同人誌《提拉米蘇》](https://www.doujin.com.tw/books/info/62499?srsltid=AY6E962IMMbYkp17CYsuOSXOed6ait4T5iesaon3im4eioQY3coxVZsO)，臨時起意留了兩點讀後感。
