@@ -24,6 +24,7 @@ const posts = (await getCollection('blog')).sort(
 	<body>
 		<Header />
 		<main>
+			<h1 class="sr-only">部落格</h1>
 			<BlogPostList posts={posts} />
 		</main>
 		<Footer />
