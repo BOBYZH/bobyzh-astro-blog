@@ -3,10 +3,11 @@
 //
 // Social profile URLs. Override with SOCIAL_HACKMD_URL and SOCIAL_GITHUB_URL.
 // Footer author name. Override with AUTHOR_NAME.
+// Site name. Override with SITE_TITLE.
 
-export const SITE_TITLE = 'Astro Blog';
 export const SITE_DESCRIPTION = 'Welcome to my website!';
 
+const DEFAULT_SITE_TITLE = 'BobYZH is developing every day';
 const DEFAULT_SOCIAL_HACKMD_URL = 'https://hackmd.io/community/@BOBYZH';
 const DEFAULT_SOCIAL_GITHUB_URL = 'https://github.com/BOBYZH';
 const DEFAULT_AUTHOR_NAME = 'Bob Yu-Zhen Huang';
@@ -27,4 +28,8 @@ export const SOCIAL_GITHUB_URL = configuredValue(
 export const AUTHOR_NAME = configuredValue(
 	import.meta.env.AUTHOR_NAME,
 	DEFAULT_AUTHOR_NAME,
+);
+export const SITE_TITLE = configuredValue(
+	import.meta.env.SITE_TITLE,
+	DEFAULT_SITE_TITLE,
 );
