@@ -5,7 +5,7 @@ import BaseHead from '../components/BaseHead.astro';
 import Footer from '../components/Footer.astro';
 import FormattedDate from '../components/FormattedDate.astro';
 import Header from '../components/Header.astro';
-import { SITE_TITLE } from '../consts';
+import { SITE_LANG, SITE_TITLE } from '../consts';
 
 type Props = CollectionEntry<'blog'>['data'] & {
 	slug?: string;
@@ -16,7 +16,7 @@ const { title, description, pubDate, updatedDate, heroImage, slug, ogType = 'art
 const shareImage = heroImage ?? (slug ? `/og/${slug}.png` : undefined);
 ---
 
-<html lang="en">
+<html lang={SITE_LANG}>
 	<head>
 		<BaseHead
 			title={`${title} | ${SITE_TITLE}`}
@@ -50,7 +50,7 @@ const shareImage = heroImage ?? (slug ? `/og/${slug}.png` : undefined);
 				margin-bottom: 1em;
 				padding: 1em 0;
 				text-align: center;
-				line-height: 1;
+				line-height: 1.35;
 			}
 			.title h1 {
 				margin: 0 0 0.5em 0;
@@ -80,7 +80,7 @@ const shareImage = heroImage ?? (slug ? `/og/${slug}.png` : undefined);
 							<FormattedDate date={pubDate} />
 							{updatedDate && (
 								<div class="last-updated-on">
-									Last updated on <FormattedDate date={updatedDate} />
+									更新於 <FormattedDate date={updatedDate} />
 								</div>
 							)}
 						</div>

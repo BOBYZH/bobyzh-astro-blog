@@ -37,6 +37,8 @@ export const SITE_TITLE = configuredValue(
 );
 
 export const SITE_TIME_ZONE = 'Asia/Taipei';
+// BCP 47 language tag for Traditional Chinese as used in Taiwan.
+export const SITE_LANG = 'zh-Hant-TW';
 
 export function getCopyrightYear(date: Date = new Date()): string {
 	return new Intl.DateTimeFormat('en', {

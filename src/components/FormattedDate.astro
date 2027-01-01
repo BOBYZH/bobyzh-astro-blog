@@ -1,15 +1,17 @@
 ---
+import { SITE_TIME_ZONE } from '../consts';
+
 interface Props {
 	date: Date;
 }
 
 const { date } = Astro.props;
+const formattedDate = new Intl.DateTimeFormat('zh-Hant-TW', {
+	year: 'numeric',
+	month: 'long',
+	day: 'numeric',
+	timeZone: SITE_TIME_ZONE,
+}).format(date);
 ---
 
-<time datetime={date.toISOString()}>
-	{date.toLocaleDateString('en-us', {
-		year: 'numeric',
-		month: 'short',
-		day: 'numeric',
-	})}
-</time>
+<time datetime={date.toISOString()}>{formattedDate}</time>
