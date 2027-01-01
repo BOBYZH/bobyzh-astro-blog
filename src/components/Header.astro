@@ -6,9 +6,9 @@ import HeaderLink from './HeaderLink.astro';
 
 <header>
 	<nav>
-		<h2>
+		<div class="site-title">
 			<a href="/">{SITE_TITLE}</a>
-		</h2>
+		</div>
 		<div class="internal-links">
 			<HeaderLink href="/">Home</HeaderLink>
 			<HeaderLink href="/blog/">Blog</HeaderLink>
@@ -17,7 +17,7 @@ import HeaderLink from './HeaderLink.astro';
 					<HeaderLink
 						href={`/${category.slug}/`}
 						title={category.labelZh}
-						aria-label={category.labelZh}
+						aria-label={`${category.labelEn}（${category.labelZh}）`}
 					>
 						{category.labelEn}
 					</HeaderLink>
@@ -54,15 +54,18 @@ import HeaderLink from './HeaderLink.astro';
 		background: white;
 		box-shadow: 0 2px 8px rgba(var(--black), 5%);
 	}
-	h2 {
+	.site-title {
 		margin: 0;
 		font-size: 1em;
+		font-weight: 700;
 		min-width: 0;
 		flex: 1 1 12rem;
+		line-height: 1.35;
+		color: rgb(var(--black));
 	}
 
-	h2 a,
-	h2 a.active {
+	.site-title a,
+	.site-title a.active {
 		text-decoration: none;
 	}
 	nav {
@@ -117,13 +120,13 @@ import HeaderLink from './HeaderLink.astro';
 		nav {
 			align-items: flex-start;
 		}
-		h2 {
+		.site-title {
 			flex: 1 1 100%;
 			font-size: clamp(1.375rem, 0.85rem + 2.4vw, 1.625rem);
 			line-height: 1.25;
 		}
-		h2 a,
-		h2 a.active {
+		.site-title a,
+		.site-title a.active {
 			display: inline-block;
 			padding: 0.7rem 0 0.25rem;
 			line-height: 1.25;
