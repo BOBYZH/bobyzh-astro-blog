@@ -3,7 +3,7 @@ title: '關於更換部落格的考量，兼論「長期」到底是多長？'
 description: '2020 年元旦在 Medium 開站時就預告要停站，趕在滿七年的前一天，總算把新站架起來惹。'
 pubDate: 'Dec 31 2026'
 heroImage: '../../assets/covers/why-i-moved-from-medium-cover-1600x800.webp'
-ogImage: 'https://pub-18a6f589f62d46cd9d77761d7b7e167e.r2.dev/why-i-moved-from-medium-og-1200x630.png'
+ogImage: 'https://pub-18a6f589f62d46cd9d77761d7b7e167e.r2.dev/og/why-i-moved-from-medium-og-1200x630.png'
 ---
 
 不知道有沒有人注意過，我在 [Medium 的個人簡介](https://medium.com/@writtenByBobYZHuang)裡，曾開宗明義就把停用該站列為經營該站的長期目標（？）

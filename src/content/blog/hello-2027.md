@@ -3,7 +3,7 @@ title: '2026, a new blog before a new job'
 description: '去年元旦偷懶沒寫的年度回顧，拖到年底連部落格都換了。今年的目標嘛，先找到新工作再說。'
 pubDate: 'Jan 01 2027'
 heroImage: '../../assets/covers/hello-2027-new-blog-new-job-cover-1600x800.webp'
-ogImage: 'https://pub-18a6f589f62d46cd9d77761d7b7e167e.r2.dev/hello-2027-new-blog-new-job-og-1200x630.png'
+ogImage: 'https://pub-18a6f589f62d46cd9d77761d7b7e167e.r2.dev/og/hello-2027-new-blog-new-job-og-1200x630.png'
 ---
 
 ## 新年新希望，先找到新工作再說

@@ -4,7 +4,7 @@ description: '從捷運上拿到的牛肉麵節文宣，到冬夏各二十四小
 pubDate: 'Dec 31 2026'
 category: 'society-culture'
 heroImage: '../../../assets/covers/intro-society-culture-cover-1600x800.webp'
-ogImage: 'https://pub-18a6f589f62d46cd9d77761d7b7e167e.r2.dev/intro-society-culture-og-1200x630.png'
+ogImage: 'https://pub-18a6f589f62d46cd9d77761d7b7e167e.r2.dev/og/intro-society-culture-og-1200x630.png'
 ---
 *Society & Culture*
 
