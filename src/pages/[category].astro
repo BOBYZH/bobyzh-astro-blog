@@ -31,6 +31,11 @@ const pageTitle = `${category.labelEn} | ${SITE_TITLE}`;
 		h1 {
 			margin: 0 0 1.5rem;
 		}
+		@media (max-width: 720px) {
+			h1 {
+				font-size: 1.7em;
+			}
+		}
 	</style>
 	<main>
 		<h1 title={category.labelZh}>{category.labelEn}</h1>
