@@ -1,3 +1,84 @@
 ---
-return Astro.redirect('/blog/');
+import { getEntry, render } from 'astro:content';
+import { SITE_TITLE } from '../consts';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const home = await getEntry('home', 'home');
+
+if (!home) {
+	throw new Error('Missing homepage content: src/content/home.md');
+}
+
+const { Content } = await render(home);
 ---
+
+<BaseLayout title={SITE_TITLE} description={home.data.description}>
+	<style slot="head">
+		main.home {
+			width: 720px;
+			padding-top: 3.5em;
+			padding-bottom: 4em;
+		}
+		.home-copy :global(p:first-child) {
+			margin: 0 0 1.25rem;
+			color: rgb(var(--gray));
+			font-size: 0.95em;
+			line-height: 1.6;
+			letter-spacing: 0.01em;
+		}
+		.home-copy :global(h1) {
+			margin: 0 0 1.75rem;
+			font-size: clamp(1.55rem, 1.15rem + 1.6vw, 2.15rem);
+			line-height: 1.45;
+		}
+		.home-copy :global(ul) {
+			margin: 0 0 2rem;
+			padding: 0;
+			list-style: none;
+		}
+		.home-copy :global(li) {
+			margin: 0 0 0.65rem;
+			padding-left: 0.9em;
+			border-left: 3px solid var(--accent);
+			color: rgb(var(--gray-dark));
+			line-height: 1.7;
+		}
+		.home-copy :global(li:last-child) {
+			margin-bottom: 0;
+		}
+		.home-cta {
+			display: inline-block;
+			margin-top: 0.35rem;
+			padding: 0.55em 1.15em;
+			border: 2px solid var(--accent);
+			border-radius: 8px;
+			background: var(--accent);
+			color: #fff;
+			text-decoration: none;
+			line-height: 1.3;
+		}
+		.home-cta:hover,
+		.home-cta:focus-visible {
+			border-color: var(--accent-dark);
+			background: var(--accent-dark);
+			color: #fff;
+		}
+		@media (max-width: 720px) {
+			main.home {
+				padding-top: 1.5em;
+				padding-bottom: 2.5em;
+			}
+			.home-copy :global(h1) {
+				font-size: 1.45rem;
+			}
+		}
+	</style>
+	<main class="home">
+		<div class="home-copy">
+			<Content />
+		</div>
+		<p>
+			<a class="home-cta" href={home.data.ctaHref}>{home.data.ctaLabel}</a>
+		</p>
+	</main>
+</BaseLayout>
