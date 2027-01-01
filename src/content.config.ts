@@ -23,7 +23,7 @@ const blog = defineCollection({
 
 const home = defineCollection({
 	// Keep the homepage file outside `src/content/blog` so it is not listed as a post.
-	loader: glob({ base: './src/content', pattern: 'home.md' }),
+	loader: glob({ base: './src/content', pattern: 'home.mdx' }),
 	schema: z.object({
 		description: z.string(),
 		ctaLabel: z.string(),

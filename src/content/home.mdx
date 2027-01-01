@@ -1,0 +1,27 @@
+---
+description: An everyday developer exploring technology, culture, and entertainment, especially in the age of AI.
+ctaLabel: 瀏覽最新文章 →
+ctaHref: /blog/
+---
+import { Image } from 'astro:assets';
+import homeHero from '../assets/home/home-hero-1600x800.webp';
+
+<p>An everyday developer exploring technology, culture, and entertainment,<br/>especially in the age of AI.</p>
+
+# 在什麼都可以問 AI 的時代，還有什麼值得自己動手、動腦，甚至動筆？
+
+<Image
+	class="home-hero"
+	src={homeHero}
+	alt="兩隻手分別組裝幾何積木並在筆記本上繪圖，上方有分岔的探索路徑與微弱發光的節點。"
+	width={1600}
+	height={800}
+	widths={[360, 720, 1080, 1440]}
+	sizes="(max-width: 720px) calc(100vw - 2em), 720px"
+	loading="eager"
+	fetchpriority="high"
+/>
+
+- 有些事情，總得親自試過才知道。
+- 有些事情，愈想愈不理所當然。
+- 有些東西，不改一下怎麼好玩？
