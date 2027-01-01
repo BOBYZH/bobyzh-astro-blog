@@ -20,7 +20,7 @@ category: 'leisure-hobbies'
 
 ## 遊戲與模型不改怎麼玩？
 
-[當年從修改遊戲找到寫程式的樂趣](https://medium.com/@writtenByBobYZHuang/%E5%BE%9E-%E4%BF%AE%E6%94%B9%E9%81%8A%E6%88%B2-%E6%89%BE%E5%88%B0%E5%AF%AB%E7%A8%8B%E5%BC%8F%E7%9A%84%E6%A8%82%E8%B6%A3-alpha-camp%E5%85%A8%E7%AB%AF%E7%B6%B2%E8%B7%AF%E9%96%8B%E7%99%BC%E7%AC%AC%E4%B8%80%E5%AD%B8%E6%9C%9F%E8%AA%B2%E7%A8%8B%E5%BF%83%E5%BE%97-%E7%AC%AC%E4%BA%8C%E9%83%A8%E5%88%86-%E5%9F%BA%E7%A4%8E-%E6%9A%96%E8%BA%AB-cd9cea1e93d0)（例如上古卷軸、異塵餘生系列的海量mod，玩起來比JS、PHP的套件管理還麻煩），後來玩起組裝模型，看到同廠牌不同系列、不同廠牌套件甚至是其他材料，也會想試試看能不能切削貼合，官方不出來、自己改出來。
+[當年從修改遊戲找到寫程式的樂趣](https://medium.com/@writtenByBobYZHuang/%E5%BE%9E-%E4%BF%AE%E6%94%B9%E9%81%8A%E6%88%B2-%E6%89%BE%E5%88%B0%E5%AF%AB%E7%A8%8B%E5%BC%8F%E7%9A%84%E6%A8%82%E8%B6%A3-alpha-camp%E5%85%A8%E7%AB%AF%E7%B6%B2%E8%B7%AF%E9%96%8B%E7%99%BC%E7%AC%AC%E4%B8%80%E5%AD%B8%E6%9C%9F%E8%AA%B2%E7%A8%8B%E5%BF%83%E5%BE%97-%E7%AC%AC%E4%BA%8C%E9%83%A8%E5%88%86-%E5%9F%BA%E7%A4%8E-%E6%9A%96%E8%BA%AB-cd9cea1e93d0)（例如上古卷軸、異塵餘生系列的海量MOD，玩起來比JS、PHP的套件管理還麻煩），後來玩起組裝模型，看到同廠牌不同系列、不同廠牌套件甚至是其他材料，也會想試試看能不能切削貼合，官方不出來、自己改出來。
 
 不同於遊戲和程式碼這類軟體，修改之前還能備份存檔，模型這種硬體改壞只能試著黏回去、買一盒重來、將就或無視（？）
 
