@@ -8,6 +8,9 @@ import { defineConfig, fontProviders } from 'astro/config';
 export default defineConfig({
 	site: 'https://bobyzh.pages.dev',
 	trailingSlash: 'always',
+	image: {
+		domains: ['pub-18a6f589f62d46cd9d77761d7b7e167e.r2.dev'],
+	},
 	integrations: [mdx(), sitemap()],
 	fonts: [
 		{

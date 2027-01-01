@@ -14,7 +14,8 @@ const blog = defineCollection({
 			// Transform string to Date object
 			pubDate: z.coerce.date(),
 			updatedDate: z.coerce.date().optional(),
-			heroImage: z.optional(image()),
+			heroImage: z.optional(z.union([z.string().url(), image()])),
+			ogImage: z.optional(z.string().url()),
 			// Optional. Uncategorized posts still appear on /blog.
 			category: z.enum(BLOG_CATEGORY_SLUGS).optional(),
 		}),

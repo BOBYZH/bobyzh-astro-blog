@@ -3,7 +3,8 @@ title: '分類說明：娛樂休閒'
 description: '遊戲與模型不改怎麼玩？從模型零件混搭到同人誌的書名雙關，記錄玩到一半忍不住動手、動腦的那些事。'
 pubDate: 'Dec 31 2026'
 category: 'leisure-hobbies'
-# heroImage: '../../../assets/blog-placeholder-5.jpg'
+heroImage: 'https://pub-18a6f589f62d46cd9d77761d7b7e167e.r2.dev/intro-leisure-hobbies-cover.png'
+ogImage: 'https://pub-18a6f589f62d46cd9d77761d7b7e167e.r2.dev/intro-leisure-hobbies-og-1200x630.png'
 ---
 *Leisure & Hobbies*
 

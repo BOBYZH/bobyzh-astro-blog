@@ -10,8 +10,8 @@ type Props = CollectionEntry<'blog'>['data'] & {
 	ogType?: 'website' | 'article';
 };
 
-const { title, description, pubDate, updatedDate, heroImage, slug, ogType = 'article' } = Astro.props;
-const shareImage = heroImage ?? (slug ? `/og/${slug}.png` : undefined);
+const { title, description, pubDate, updatedDate, heroImage, ogImage, slug, ogType = 'article' } = Astro.props;
+const shareImage = ogImage ?? heroImage ?? (slug ? `/og/${slug}.png` : undefined);
 ---
 
 <BaseLayout
