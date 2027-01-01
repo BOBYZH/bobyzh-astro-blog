@@ -13,7 +13,8 @@ type Props = CollectionEntry<'blog'>['data'] & {
 };
 
 const { title, description, pubDate, updatedDate, heroImage, slug, ogType = 'article' } = Astro.props;
-const shareImage = heroImage ?? (slug ? `/og/${slug}.png` : undefined);
+const fallbackHero = slug ? `/og/${slug}.png` : '/og-default.png';
+const shareImage = heroImage ?? fallbackHero;
 ---
 
 <html lang="en">
@@ -70,7 +71,11 @@ const shareImage = heroImage ?? (slug ? `/og/${slug}.png` : undefined);
 		<main>
 			<article>
 				<div class="hero-image">
-					{heroImage && <Image width={1020} height={510} src={heroImage} alt="" />}
+					{heroImage ? (
+						<Image width={1020} height={510} src={heroImage} alt={title} />
+					) : (
+						<img width={1200} height={630} src={fallbackHero} alt={title} />
+					)}
 				</div>
 				<div class="prose">
 					<div class="title">
