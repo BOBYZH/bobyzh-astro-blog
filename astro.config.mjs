@@ -1,8 +1,10 @@
 // @ts-check
 
 import mdx from '@astrojs/mdx';
+import { satteri } from '@astrojs/markdown-satteri';
 import sitemap from '@astrojs/sitemap';
 import { defineConfig, fontProviders } from 'astro/config';
+import { externalLinksHastPlugin } from './src/lib/external-links-hast-plugin.mjs';
 
 // https://astro.build/config
 export default defineConfig({
@@ -10,6 +12,11 @@ export default defineConfig({
 	trailingSlash: 'always',
 	image: {
 		domains: ['pub-18a6f589f62d46cd9d77761d7b7e167e.r2.dev'],
+	},
+	markdown: {
+		processor: satteri({
+			hastPlugins: [externalLinksHastPlugin()],
+		}),
 	},
 	integrations: [mdx(), sitemap()],
 	fonts: [
