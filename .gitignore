@@ -22,3 +22,9 @@ pnpm-debug.log*
 
 # jetbrains setting folder
 .idea/
+
+# local blog files for Cloudflare R2 (keep the folder, ignore contents)
+files/blog-general/*
+!files/blog-general/.gitkeep
+files/blog-sensitive/*
+!files/blog-sensitive/.gitkeep
