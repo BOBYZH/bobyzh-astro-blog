@@ -8,10 +8,29 @@ import { SITE_TITLE } from '../consts';
 type Props = CollectionEntry<'blog'>['data'] & {
 	slug?: string;
 	ogType?: 'website' | 'article';
+	heroAlt?: string;
+	heroPlacement?: 'above-title' | 'below-title';
 };
 
-const { title, description, pubDate, updatedDate, heroImage, ogImage, slug, ogType = 'article' } = Astro.props;
+const {
+	title,
+	description,
+	pubDate,
+	updatedDate,
+	heroImage,
+	ogImage,
+	slug,
+	ogType = 'article',
+	heroAlt,
+	heroPlacement = 'above-title',
+} = Astro.props;
 const shareImage = ogImage ?? heroImage ?? (slug ? `/og/${slug}.png` : undefined);
+const heroImageAlt = heroAlt ?? title;
+const heroBelowTitle = heroPlacement === 'below-title';
+// Below-title heroes sit in the 720px prose column; above-title heroes span the page.
+const heroSizes = heroBelowTitle
+	? '(max-width: 720px) calc(100vw - 4em), 720px'
+	: '(max-width: 1020px) calc(100vw - 2em), 1020px';
 ---
 
 <BaseLayout
@@ -31,8 +50,24 @@ const shareImage = ogImage ?? heroImage ?? (slug ? `/og/${slug}.png` : undefined
 		}
 		.hero-image img {
 			display: block;
+			width: 100%;
+			height: auto;
 			margin: 0 auto;
 			border-radius: 12px;
+			box-shadow: none;
+			object-fit: contain;
+		}
+		.hero-image-inline {
+			margin: 0 0 1.75rem;
+		}
+		.hero-image-inline img {
+			width: 100%;
+			max-width: 100%;
+			height: auto;
+			border-radius: 14px;
+			background: #f4f6fb;
+			box-shadow: none;
+			object-fit: contain;
 		}
 		.prose {
 			width: 720px;
@@ -61,13 +96,28 @@ const shareImage = ogImage ?? heroImage ?? (slug ? `/og/${slug}.png` : undefined
 			.title h1 {
 				font-size: 1.7em;
 			}
+			.hero-image-inline {
+				margin-bottom: 1.35rem;
+			}
+			.hero-image-inline img {
+				border-radius: 12px;
+			}
 		}
 	</style>
 	<main>
 		<article>
-			{heroImage && (
+			{heroImage && !heroBelowTitle && (
 				<div class="hero-image">
-					<Image width={1020} height={510} src={heroImage} alt={title} />
+					<Image
+						width={1020}
+						height={510}
+						src={heroImage}
+						alt={heroImageAlt}
+						widths={[720, 1020]}
+						sizes={heroSizes}
+						loading="eager"
+						fetchpriority="high"
+					/>
 				</div>
 			)}
 			<div class="prose">
@@ -83,6 +133,20 @@ const shareImage = ogImage ?? heroImage ?? (slug ? `/og/${slug}.png` : undefined
 					<h1>{title}</h1>
 					<hr />
 				</div>
+				{heroImage && heroBelowTitle && (
+					<div class="hero-image hero-image-inline">
+						<Image
+							width={1020}
+							height={510}
+							src={heroImage}
+							alt={heroImageAlt}
+							widths={[720, 1020]}
+							sizes={heroSizes}
+							loading="eager"
+							fetchpriority="high"
+						/>
+					</div>
+				)}
 				<slot />
 			</div>
 		</article>
