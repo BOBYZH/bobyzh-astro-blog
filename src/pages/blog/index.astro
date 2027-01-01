@@ -9,7 +9,7 @@ const posts = (await getCollection('blog')).sort(
 );
 ---
 
-<BaseLayout title={SITE_TITLE} description={SITE_DESCRIPTION}>
+<BaseLayout title={`部落格 | ${SITE_TITLE}`} description={SITE_DESCRIPTION}>
 	<style slot="head">
 		main {
 			width: 960px;
