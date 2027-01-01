@@ -6,7 +6,8 @@
 // Site name. Override with SITE_TITLE.
 // Footer copyright year is computed in SITE_TIME_ZONE.
 
-export const SITE_DESCRIPTION = 'Welcome to my website!';
+export const SITE_DESCRIPTION =
+	'喜歡折騰與改造，記錄資訊技術、社會文化與娛樂休閒裡出於好奇心的實驗、觀察與思考。';
 
 const DEFAULT_SITE_TITLE = 'BobYZH is developing every day';
 const DEFAULT_SOCIAL_HACKMD_URL = 'https://hackmd.io/community/@BOBYZH';
