@@ -6,13 +6,18 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 const home = await getEntry('home', 'home');
 
 if (!home) {
-	throw new Error('Missing homepage content: src/content/home.md');
+	throw new Error('Missing homepage content: src/content/home.mdx');
 }
 
 const { Content } = await render(home);
 ---
 
 <BaseLayout title={SITE_TITLE} description={home.data.description}>
+	<link
+		slot="head"
+		rel="preconnect"
+		href="https://pub-18a6f589f62d46cd9d77761d7b7e167e.r2.dev"
+	/>
 	<style slot="head">
 		main.home {
 			width: 720px;
@@ -27,9 +32,20 @@ const { Content } = await render(home);
 			letter-spacing: 0.01em;
 		}
 		.home-copy :global(h1) {
-			margin: 0 0 1.75rem;
+			margin: 0 0 1.25rem;
 			font-size: clamp(1.55rem, 1.15rem + 1.6vw, 2.15rem);
 			line-height: 1.45;
+		}
+		.home-copy :global(img.home-hero) {
+			display: block;
+			width: 100%;
+			max-width: 100%;
+			height: auto;
+			margin: 0 0 1.75rem;
+			border-radius: 14px;
+			background: #f4f6fb;
+			box-shadow: none;
+			object-fit: contain;
 		}
 		.home-copy :global(ul) {
 			margin: 0 0 2rem;
@@ -70,6 +86,11 @@ const { Content } = await render(home);
 			}
 			.home-copy :global(h1) {
 				font-size: 1.45rem;
+				margin-bottom: 1rem;
+			}
+			.home-copy :global(img.home-hero) {
+				margin-bottom: 1.35rem;
+				border-radius: 12px;
 			}
 		}
 	</style>
