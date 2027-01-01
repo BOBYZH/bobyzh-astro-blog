@@ -27,6 +27,10 @@ const {
 const shareImage = ogImage ?? heroImage ?? (slug ? `/og/${slug}.png` : undefined);
 const heroImageAlt = heroAlt ?? title;
 const heroBelowTitle = heroPlacement === 'below-title';
+// Below-title heroes sit in the 720px prose column; above-title heroes span the page.
+const heroSizes = heroBelowTitle
+	? '(max-width: 720px) calc(100vw - 4em), 720px'
+	: '(max-width: 1020px) calc(100vw - 2em), 1020px';
 ---
 
 <BaseLayout
@@ -46,8 +50,12 @@ const heroBelowTitle = heroPlacement === 'below-title';
 		}
 		.hero-image img {
 			display: block;
+			width: 100%;
+			height: auto;
 			margin: 0 auto;
 			border-radius: 12px;
+			box-shadow: none;
+			object-fit: contain;
 		}
 		.hero-image-inline {
 			margin: 0 0 1.75rem;
@@ -100,7 +108,16 @@ const heroBelowTitle = heroPlacement === 'below-title';
 		<article>
 			{heroImage && !heroBelowTitle && (
 				<div class="hero-image">
-					<Image width={1020} height={510} src={heroImage} alt={heroImageAlt} />
+					<Image
+						width={1020}
+						height={510}
+						src={heroImage}
+						alt={heroImageAlt}
+						widths={[720, 1020]}
+						sizes={heroSizes}
+						loading="eager"
+						fetchpriority="high"
+					/>
 				</div>
 			)}
 			<div class="prose">
@@ -118,7 +135,16 @@ const heroBelowTitle = heroPlacement === 'below-title';
 				</div>
 				{heroImage && heroBelowTitle && (
 					<div class="hero-image hero-image-inline">
-						<Image width={1020} height={510} src={heroImage} alt={heroImageAlt} />
+						<Image
+							width={1020}
+							height={510}
+							src={heroImage}
+							alt={heroImageAlt}
+							widths={[720, 1020]}
+							sizes={heroSizes}
+							loading="eager"
+							fetchpriority="high"
+						/>
 					</div>
 				)}
 				<slot />
