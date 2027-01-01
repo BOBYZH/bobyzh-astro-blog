@@ -1,7 +1,7 @@
 ---
 description: An everyday developer exploring technology, culture, and entertainment, especially in the age of AI.
 ctaLabel: 瀏覽最新文章 →
-ctaHref: /blog
+ctaHref: /blog/
 ---
 
 An everyday developer exploring technology, culture, and entertainment,

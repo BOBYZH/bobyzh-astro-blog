@@ -11,11 +11,11 @@ import HeaderLink from './HeaderLink.astro';
 		</h2>
 		<div class="internal-links">
 			<HeaderLink href="/">Home</HeaderLink>
-			<HeaderLink href="/blog">Blog</HeaderLink>
+			<HeaderLink href="/blog/">Blog</HeaderLink>
 			{
 				BLOG_CATEGORIES.map((category) => (
 					<HeaderLink
-						href={`/${category.slug}`}
+						href={`/${category.slug}/`}
 						title={category.labelZh}
 						aria-label={category.labelZh}
 					>
@@ -23,7 +23,7 @@ import HeaderLink from './HeaderLink.astro';
 					</HeaderLink>
 				))
 			}
-			<HeaderLink href="/about">About</HeaderLink>
+			<HeaderLink href="/about/">About</HeaderLink>
 		</div>
 		<div class="social-links">
 			<a href={SOCIAL_HACKMD_URL} target="_blank">
