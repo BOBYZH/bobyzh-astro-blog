@@ -8,10 +8,13 @@ import { SITE_TITLE } from '../consts';
 type Props = CollectionEntry<'blog'>['data'] & {
 	slug?: string;
 	ogType?: 'website' | 'article';
+	heroAlt?: string;
 };
 
-const { title, description, pubDate, updatedDate, heroImage, ogImage, slug, ogType = 'article' } = Astro.props;
+const { title, description, pubDate, updatedDate, heroImage, ogImage, slug, ogType = 'article', heroAlt } =
+	Astro.props;
 const shareImage = ogImage ?? heroImage ?? (slug ? `/og/${slug}.png` : undefined);
+const heroImageAlt = heroAlt ?? title;
 ---
 
 <BaseLayout
@@ -67,7 +70,7 @@ const shareImage = ogImage ?? heroImage ?? (slug ? `/og/${slug}.png` : undefined
 		<article>
 			{heroImage && (
 				<div class="hero-image">
-					<Image width={1020} height={510} src={heroImage} alt={title} />
+					<Image width={1020} height={510} src={heroImage} alt={heroImageAlt} />
 				</div>
 			)}
 			<div class="prose">
