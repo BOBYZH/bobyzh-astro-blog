@@ -23,7 +23,7 @@ const posts = (await getCollection('blog', ({ data }) => data.category === categ
 const pageTitle = `${category.labelEn} | ${SITE_TITLE}`;
 ---
 
-<BaseLayout title={pageTitle} description={`${category.labelEn} posts`}>
+<BaseLayout title={pageTitle} description={category.description}>
 	<style slot="head">
 		main {
 			width: 960px;

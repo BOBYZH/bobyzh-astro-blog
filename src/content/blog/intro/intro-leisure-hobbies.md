@@ -7,7 +7,7 @@ category: 'leisure-hobbies'
 ---
 *Leisure & Hobbies*
 
-有次看完[《機動戰士鋼彈 水星的魔女》的百合同人誌《提拉米蘇》](https://www.doujin.com.tw/books/info/62499?srsltid=AY6E962IMMbYkp17CYsuOSXOed6ait4T5iesaon3im4eioQY3coxVZsO)，臨時起意留了兩點讀後感。
+有次看完[《機動戰士鋼彈 水星的魔女》的百合同人誌《提拉米蘇》](https://www.doujin.com.tw/books/info/62499)，臨時起意留了兩點讀後感。
 
 1. 這個時間點登場的[風靈鋼彈](https://tw.gundam-official.com/witch-from-mercury/mobile-suit/1/)，應該已經是[修改型](https://tw.gundam-official.com/witch-from-mercury/mobile-suit/19/)了吧(動畫第一季結尾「[番茄醬](https://u-acg.com/archives/26559)」迷因)，但漫畫畫成原版？
 2. 書名除了有「米蘇」兩個字，想到是否使用[「拉我起來」、「帶我走」的意象](https://crossing.cw.com.tw/article/18421)，還挺浪漫的。

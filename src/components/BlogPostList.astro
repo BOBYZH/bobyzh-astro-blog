@@ -23,7 +23,7 @@ const { posts, emptyMessage = 'No posts yet.' } = Astro.props;
 							{post.data.heroImage && (
 								<Image width={720} height={360} src={post.data.heroImage} alt="" />
 							)}
-							<h4 class="title">{post.data.title}</h4>
+							<h2 class="title">{post.data.title}</h2>
 							<p class="description">{post.data.description}</p>
 							<p class="date">
 								<FormattedDate date={post.data.pubDate} />
@@ -73,6 +73,7 @@ const { posts, emptyMessage = 'No posts yet.' } = Astro.props;
 		margin: 0;
 		color: rgb(var(--black));
 		line-height: 1.35;
+		font-size: 1.563em;
 	}
 	.description {
 		display: -webkit-box;
@@ -89,7 +90,7 @@ const { posts, emptyMessage = 'No posts yet.' } = Astro.props;
 		margin: 0.25rem 0 0;
 		color: rgb(var(--gray));
 	}
-	ul li a:hover h4,
+	ul li a:hover h2,
 	ul li a:hover .description,
 	ul li a:hover .date {
 		color: rgb(var(--accent));

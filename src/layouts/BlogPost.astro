@@ -58,6 +58,11 @@ const shareImage = heroImage ?? (slug ? `/og/${slug}.png` : undefined);
 		.last-updated-on {
 			font-style: italic;
 		}
+		@media (max-width: 720px) {
+			.title h1 {
+				font-size: 1.7em;
+			}
+		}
 	</style>
 	<main>
 		<article>
