@@ -1,12 +1,22 @@
 ---
+import aboutCover from '../assets/covers/about-cover-1600x800.webp';
 import Layout from '../layouts/BlogPost.astro';
+
+const ABOUT_OG_IMAGE =
+	'https://pub-18a6f589f62d46cd9d77761d7b7e167e.r2.dev/og/about-og-1200x630.png';
+const ABOUT_HERO_ALT =
+	'一張工作桌上由左到右擺著電路板與工具、書本與筆記、筆電，以及模型零件和遊戲手把，上方以藍色微光節點串成探索歷程。';
 ---
 
 <Layout
   title="About Me"
   description="從折騰軟硬體、大學人文社會訓練到轉行程式開發，記錄在生成式 AI 時代裡，對資訊技術、社會文化與休閒娛樂出於好奇心的實驗、觀察與思考。"
   pubDate={new Date('December 31 2026')}
-  ogType="website" /* heroImage={AboutHeroImage} */
+  ogType="website"
+  ogImage={ABOUT_OG_IMAGE}
+  heroImage={aboutCover}
+  heroAlt={ABOUT_HERO_ALT}
+  heroPlacement="below-title"
 >
   <ul>
     <li>
