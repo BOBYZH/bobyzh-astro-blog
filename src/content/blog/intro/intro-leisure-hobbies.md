@@ -12,7 +12,7 @@ category: 'leisure-hobbies'
 1. 這個時間點登場的[風靈鋼彈](https://tw.gundam-official.com/witch-from-mercury/mobile-suit/1/)，應該已經是[修改型](https://tw.gundam-official.com/witch-from-mercury/mobile-suit/19/)了吧（動畫第一季結尾「[番茄醬](https://u-acg.com/archives/26559)」迷因），但漫畫畫成原版？
 2. 書名除了有「米蘇」兩個字，想到是否使用[「拉我起來」、「帶我走」的意象](https://crossing.cw.com.tw/article/18421)，還挺浪漫的。
 
-後來收到作者回信，才知道她為了畫鋼彈，還特地買了模型當參考，但可惜不熟鋼普拉買到原版機體......。
+後來收到作者回信，才知道她為了畫鋼彈，還特地買了模型當參考，但可惜不熟鋼普拉買到原版機體......
 
 至於書名，作者表示單純覺得拿「米蘇」兩個字取個很廢的諧音，配上很嚴肅的故事，反差很有趣。
 
