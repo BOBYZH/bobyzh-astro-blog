@@ -2,7 +2,6 @@
 import BaseHead from '../components/BaseHead.astro';
 import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
-import { BLOG_CATEGORIES } from '../categories';
 import { SITE_TITLE } from '../consts';
 
 const pageTitle = `找不到頁面 | ${SITE_TITLE}`;
@@ -21,13 +20,22 @@ const pageDescription = '這個網址沒有對應的頁面。每天都在開發�
 			h1 {
 				margin: 0 0 1rem;
 			}
-			.links {
-				display: flex;
-				flex-wrap: wrap;
-				gap: 0.75rem 1.25rem;
-				padding: 0;
-				margin: 1.5rem 0 0;
-				list-style: none;
+			.back-button {
+				display: inline-block;
+				margin-top: 0.5rem;
+				padding: 0.55em 1.15em;
+				border: 2px solid var(--accent);
+				border-radius: 8px;
+				background: var(--accent);
+				color: #fff;
+				text-decoration: none;
+				line-height: 1.3;
+			}
+			.back-button:hover,
+			.back-button:focus-visible {
+				border-color: var(--accent-dark);
+				background: var(--accent-dark);
+				color: #fff;
 			}
 		</style>
 	</head>
@@ -36,21 +44,22 @@ const pageDescription = '這個網址沒有對應的頁面。每天都在開發�
 		<main>
 			<h1>404</h1>
 			<p>這頁大概是去改模型了，還沒回來。也可能是網址走錯實驗室，或我還沒寫到這裡（？）</p>
-			<p>每天都在開發，跟每個網址都存在，是兩回事。先從下面這些地方繼續逛吧。</p>
-			<ul class="links">
-				<li><a href="/blog/">回部落格</a></li>
-				{
-					BLOG_CATEGORIES.map((category) => (
-						<li>
-							<a href={`/${category.slug}/`} title={category.labelEn}>
-								{category.labelZh}
-							</a>
-						</li>
-					))
-				}
-				<li><a href="/about/">關於我</a></li>
-			</ul>
+			<p>每天都在開發，跟每個網址都存在，是兩回事。</p>
+			<p>
+				<a class="back-button" href="/blog/" id="go-back">回上一頁</a>
+			</p>
 		</main>
 		<Footer />
+		<script>
+			const goBack = document.getElementById('go-back');
+			goBack?.addEventListener('click', (event) => {
+				const canGoBack = window.history.length > 1 && document.referrer !== '';
+				if (!canGoBack) {
+					return;
+				}
+				event.preventDefault();
+				history.back();
+			});
+		</script>
 	</body>
 </html>
