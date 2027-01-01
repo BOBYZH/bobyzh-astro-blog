@@ -2,7 +2,7 @@
 title: '關於更換部落格的考量，兼論「長期」到底是多長？'
 description: '2020 年元旦在 Medium 開站時就預告要停站，趕在滿七年的前一天，總算把新站架起來惹。'
 pubDate: 'Dec 31 2026'
-heroImage: 'https://pub-18a6f589f62d46cd9d77761d7b7e167e.r2.dev/why-i-moved-from-medium-cover.png'
+heroImage: '../../assets/covers/why-i-moved-from-medium-cover-1600x800.webp'
 ogImage: 'https://pub-18a6f589f62d46cd9d77761d7b7e167e.r2.dev/why-i-moved-from-medium-og-1200x630.png'
 ---
 
