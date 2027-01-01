@@ -6,7 +6,7 @@ heroImage: 'https://pub-18a6f589f62d46cd9d77761d7b7e167e.r2.dev/why-i-moved-from
 ogImage: 'https://pub-18a6f589f62d46cd9d77761d7b7e167e.r2.dev/why-i-moved-from-medium-og-1200x630.png'
 ---
 
-不知道有沒有人注意過，我在 [Medium 的個人簡介](https://medium.com/@writtenByBobYZHuang)裡，開宗明義就把停用該站列為經營該站的長期目標（？）
+不知道有沒有人注意過，我在 [Medium 的個人簡介](https://medium.com/@writtenByBobYZHuang)裡，曾開宗明義就把停用該站列為經營該站的長期目標（？）
 
 當時配合 ALPHA Camp 的課程，開始記錄學習網頁開發的過程，想說既然都要學著做網站了，日後自己的部落格當然也要自己做。至於這個「日後」，翻了一下去年元旦發的年度回顧，居然還在規劃重啟這個計畫……
 
