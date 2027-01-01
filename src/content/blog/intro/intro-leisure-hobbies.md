@@ -4,7 +4,7 @@ description: '遊戲與模型不改怎麼玩？從模型零件混搭到同人誌
 pubDate: 'Dec 31 2026'
 category: 'leisure-hobbies'
 heroImage: '../../../assets/covers/intro-leisure-hobbies-cover-1600x800.webp'
-ogImage: 'https://pub-18a6f589f62d46cd9d77761d7b7e167e.r2.dev/intro-leisure-hobbies-og-1200x630.png'
+ogImage: 'https://pub-18a6f589f62d46cd9d77761d7b7e167e.r2.dev/og/intro-leisure-hobbies-og-1200x630.png'
 ---
 *Leisure & Hobbies*
 

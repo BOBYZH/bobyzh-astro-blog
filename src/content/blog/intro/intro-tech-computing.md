@@ -4,7 +4,7 @@ description: '從翻轉筆電裝 Ubuntu，到拿本地 AI 玩成語，記錄一�
 pubDate: 'Dec 31 2026'
 category: 'tech-computing'
 heroImage: '../../../assets/covers/intro-tech-computing-cover-1600x800.webp'
-ogImage: 'https://pub-18a6f589f62d46cd9d77761d7b7e167e.r2.dev/intro-tech-computing-og-1200x630.png'
+ogImage: 'https://pub-18a6f589f62d46cd9d77761d7b7e167e.r2.dev/og/intro-tech-computing-og-1200x630.png'
 ---
 *Tech & Computing*
 
