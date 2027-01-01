@@ -1,0 +1,11 @@
+<script>
+	const goBack = document.getElementById('go-back');
+	goBack?.addEventListener('click', (event) => {
+		const canGoBack = window.history.length > 1 && document.referrer !== '';
+		if (!canGoBack) {
+			return;
+		}
+		event.preventDefault();
+		history.back();
+	});
+</script>

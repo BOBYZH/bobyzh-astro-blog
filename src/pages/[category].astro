@@ -1,11 +1,9 @@
 ---
 import { getCollection } from 'astro:content';
-import BaseHead from '../components/BaseHead.astro';
 import BlogPostList from '../components/BlogPostList.astro';
-import Footer from '../components/Footer.astro';
-import Header from '../components/Header.astro';
 import { BLOG_CATEGORIES } from '../categories';
-import { SITE_LANG, SITE_TITLE } from '../consts';
+import { SITE_TITLE } from '../consts';
+import BaseLayout from '../layouts/BaseLayout.astro';
 
 export function getStaticPaths() {
 	return BLOG_CATEGORIES.map((category) => ({
@@ -25,25 +23,17 @@ const posts = (await getCollection('blog', ({ data }) => data.category === categ
 const pageTitle = `${category.labelEn} | ${SITE_TITLE}`;
 ---
 
-<!doctype html>
-<html lang={SITE_LANG}>
-	<head>
-		<BaseHead title={pageTitle} description={`${category.labelEn} posts`} />
-		<style>
-			main {
-				width: 960px;
-			}
-			h1 {
-				margin: 0 0 1.5rem;
-			}
-		</style>
-	</head>
-	<body>
-		<Header />
-		<main>
-			<h1 title={category.labelZh}>{category.labelEn}</h1>
-			<BlogPostList posts={posts} emptyMessage="No posts in this category yet." />
-		</main>
-		<Footer />
-	</body>
-</html>
+<BaseLayout title={pageTitle} description={`${category.labelEn} posts`}>
+	<style slot="head">
+		main {
+			width: 960px;
+		}
+		h1 {
+			margin: 0 0 1.5rem;
+		}
+	</style>
+	<main>
+		<h1 title={category.labelZh}>{category.labelEn}</h1>
+		<BlogPostList posts={posts} emptyMessage="No posts in this category yet." />
+	</main>
+</BaseLayout>
