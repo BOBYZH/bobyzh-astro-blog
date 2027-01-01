@@ -3,23 +3,20 @@ description: An everyday developer exploring technology, culture, and entertainm
 ctaLabel: 瀏覽最新文章 →
 ctaHref: /blog/
 ---
-import { Image } from 'astro:assets';
-import homeHero from '../assets/home/home-hero-1600x800.webp';
 
 <p>An everyday developer exploring technology, culture, and entertainment,<br/>especially in the age of AI.</p>
 
 # 在什麼都可以問 AI 的時代，還有什麼值得自己動手、動腦，甚至動筆？
 
-<Image
+<img
 	class="home-hero"
-	src={homeHero}
+	src="https://pub-18a6f589f62d46cd9d77761d7b7e167e.r2.dev/home-hero-1600x800.png"
 	alt="兩隻手分別組裝幾何積木並在筆記本上繪圖，上方有分岔的探索路徑與微弱發光的節點。"
-	width={1600}
-	height={800}
-	widths={[360, 720, 1080, 1440]}
-	sizes="(max-width: 720px) calc(100vw - 2em), 720px"
+	width="1600"
+	height="800"
 	loading="eager"
 	fetchpriority="high"
+	decoding="async"
 />
 
 - 有些事情，總得親自試過才知道。

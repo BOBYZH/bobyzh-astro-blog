@@ -13,6 +13,11 @@ const { Content } = await render(home);
 ---
 
 <BaseLayout title={SITE_TITLE} description={home.data.description}>
+	<link
+		slot="head"
+		rel="preconnect"
+		href="https://pub-18a6f589f62d46cd9d77761d7b7e167e.r2.dev"
+	/>
 	<style slot="head">
 		main.home {
 			width: 720px;
