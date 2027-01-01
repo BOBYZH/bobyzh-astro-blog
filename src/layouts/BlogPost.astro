@@ -9,12 +9,24 @@ type Props = CollectionEntry<'blog'>['data'] & {
 	slug?: string;
 	ogType?: 'website' | 'article';
 	heroAlt?: string;
+	heroPlacement?: 'above-title' | 'below-title';
 };
 
-const { title, description, pubDate, updatedDate, heroImage, ogImage, slug, ogType = 'article', heroAlt } =
-	Astro.props;
+const {
+	title,
+	description,
+	pubDate,
+	updatedDate,
+	heroImage,
+	ogImage,
+	slug,
+	ogType = 'article',
+	heroAlt,
+	heroPlacement = 'above-title',
+} = Astro.props;
 const shareImage = ogImage ?? heroImage ?? (slug ? `/og/${slug}.png` : undefined);
 const heroImageAlt = heroAlt ?? title;
+const heroBelowTitle = heroPlacement === 'below-title';
 ---
 
 <BaseLayout
@@ -36,6 +48,18 @@ const heroImageAlt = heroAlt ?? title;
 			display: block;
 			margin: 0 auto;
 			border-radius: 12px;
+		}
+		.hero-image-inline {
+			margin: 0 0 1.75rem;
+		}
+		.hero-image-inline img {
+			width: 100%;
+			max-width: 100%;
+			height: auto;
+			border-radius: 14px;
+			background: #f4f6fb;
+			box-shadow: none;
+			object-fit: contain;
 		}
 		.prose {
 			width: 720px;
@@ -64,11 +88,17 @@ const heroImageAlt = heroAlt ?? title;
 			.title h1 {
 				font-size: 1.7em;
 			}
+			.hero-image-inline {
+				margin-bottom: 1.35rem;
+			}
+			.hero-image-inline img {
+				border-radius: 12px;
+			}
 		}
 	</style>
 	<main>
 		<article>
-			{heroImage && (
+			{heroImage && !heroBelowTitle && (
 				<div class="hero-image">
 					<Image width={1020} height={510} src={heroImage} alt={heroImageAlt} />
 				</div>
@@ -86,6 +116,11 @@ const heroImageAlt = heroAlt ?? title;
 					<h1>{title}</h1>
 					<hr />
 				</div>
+				{heroImage && heroBelowTitle && (
+					<div class="hero-image hero-image-inline">
+						<Image width={1020} height={510} src={heroImage} alt={heroImageAlt} />
+					</div>
+				)}
 				<slot />
 			</div>
 		</article>
